@@ -5,7 +5,7 @@
 **Reference:** TBS-INT-2026-4616  
 **Author:** Darajat Mohammed  
 **Date:** 22nd December 2026  
-**Companion article:** [Hashnode](LINK_WHEN_PUBLISHED)
+**Companion article:** [Hashnode](https://darajat.hashnode.dev/what-a-soc-analyst-sees-in-every-packet-networking-for-defenders)
 
 > **Series note:** This is the second entry in my internship series. Each report documents method, reasoning, and verified lab work so future readers and beginners can follow the same path. No flags or quiz answers are included where they would spoil a TryHackMe room.
 
@@ -236,6 +236,6 @@ Completed **TryHackMe DNS in Detail (100%)**. Using `nslookup` in the lab:
 
 ---
 
-*Part of the Inside a SOC Internship series. Companion article on Hashnode, link: LINK_WHEN_PUBLISHED*
+*Part of the Inside a SOC Internship series. Companion article on Hashnode, [link](https://darajat.hashnode.dev/what-a-soc-analyst-sees-in-every-packet-networking-for-defenders)*
 
 *Until then, keep exploring, keep experimenting, keep learning.*
