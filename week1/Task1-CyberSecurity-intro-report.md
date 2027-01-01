@@ -5,7 +5,7 @@
 **Reference:** TBS-INT-2026-4616  
 **Author:** Darajat Mohammed  
 **Date:** 20th December, 2026  
-**Companion article:** [Hashnode](LINK_WHEN_PUBLISHED)
+**Companion article:** [Hashnode]((https://darajat.hashnode.dev/what-a-soc-analyst-actually-does-before-the-breach))
 
 > **Series note:** This is the first entry in my internship series. Each report documents method, reasoning, and verified lab work so future readers and beginners can follow the same path. No flags or quiz answers are included where they would spoil a TryHackMe room.
 
@@ -247,6 +247,6 @@ Frameworks studied: OSSTMM, OWASP, NIST CSF, and NCSC CAF.
 
 ---
 
-*Part of the Inside a SOC Internship series. Companion article on Hashnode, link: LINK_WHEN_PUBLISHED*
+*Part of the Inside a SOC Internship series. Companion article on Hashnode, [link](https://darajat.hashnode.dev/what-a-soc-analyst-actually-does-before-the-breach)*
 
 *Until then, keep exploring, keep experimenting, keep learning.*
