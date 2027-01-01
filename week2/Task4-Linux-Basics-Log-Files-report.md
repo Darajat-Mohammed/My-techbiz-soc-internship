@@ -97,11 +97,13 @@ Linux stores system, authentication, and application logs under `/var/log`.
 
 ### Failed Login Search with grep
 
+Use the following commands to search authentication logs for failed login attempts:
+
 ```bash
-grep 'Failed' /var/log/auth.log
-grep 'Failed password' /var/log/auth.log
-grep 'Failed' /var/log/auth.log | grep 'root'
-tail -f /var/log/auth.log
+- grep 'Failed' /var/log/auth.log
+- grep 'Failed password' /var/log/auth.log
+- grep 'Failed' /var/log/auth.log | grep 'root'
+- tail -f /var/log/auth.log
 ```
 
 - `grep 'Failed' /var/log/auth.log` isolates failed authentication attempts.
