@@ -102,10 +102,11 @@ grep 'Failed' /var/log/auth.log
 grep 'Failed password' /var/log/auth.log
 grep 'Failed' /var/log/auth.log | grep 'root'
 tail -f /var/log/auth.log
+```
+
 - `grep 'Failed' /var/log/auth.log` isolates failed authentication attempts.
 - Piping to `grep 'root'` narrows to root login failures.
 - `tail -f /var/log/auth.log` streams new entries live during active triage.
-```
 
 ### What I Did
 
