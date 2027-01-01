@@ -4,7 +4,7 @@
 **Programme:** TechBiz Academy SOC Analyst Internship, Cohort B-505  
 **Reference:** TBS-INT-2026-4616  
 **Author:** Darajat Mohammed  
-**Date:** December 2026  
+**Date:** 26th December, 2026  
 **Companion article:** [Hashnode](LINK_WHEN_PUBLISHED)
 
 > **Series note:** This report documents method, reasoning, and verified lab work from my Linux log analysis task. Flags and quiz answers are omitted so TryHackMe rooms keep their learning value for other beginners.
@@ -99,24 +99,22 @@ Linux stores system, authentication, and application logs under `/var/log`.
 
 Use the following commands to search authentication logs for failed login attempts:
 
-```bash
-- grep 'Failed' /var/log/auth.log
-- grep 'Failed password' /var/log/auth.log
-- grep 'Failed' /var/log/auth.log | grep 'root'
-- tail -f /var/log/auth.log
-```
+    grep 'Failed' /var/log/auth.log
+    grep 'Failed password' /var/log/auth.log
+    grep 'Failed' /var/log/auth.log | grep 'root'
+    tail -f /var/log/auth.log
 
 - `grep 'Failed' /var/log/auth.log` isolates failed authentication attempts.
 - Piping to `grep 'root'` narrows to root login failures.
 - `tail -f /var/log/auth.log` streams new entries live during active triage.
 
-### What I Did
+### What I did
 
 - Practised navigating to `/var/log` and inspecting `auth.log` / `syslog`.
 - Ran `grep 'Failed' /var/log/auth.log` and filtered further with `grep 'root'`.
 - Watched live logs with `tail -f /var/log/auth.log`.
 
-### What I Learned
+### What I learned
 
 - `auth.log` is the first place to look for login failures and privilege escalation on Linux.
 - Combining `grep` filters reduces noise quickly.
@@ -128,7 +126,7 @@ Use the following commands to search authentication logs for failed login attemp
 
 ### Log Types
 
-Application, Audit, Security, Server, System, Network, Database, and Web Server logs.
+- Application, Audit, Security, Server, System, Network, Database, and Web Server logs.
 
 ### Log Formats
 
@@ -138,14 +136,14 @@ Application, Audit, Security, Server, System, Network, Database, and Web Server 
 
 ### Log Standards
 
-Common Event Expression (CEE), OWASP Logging Cheat Sheet, Syslog Protocol, NIST SP 800-92, plus cloud logging guidelines.
+- Common Event Expression (CEE), OWASP Logging Cheat Sheet, Syslog Protocol, NIST SP 800-92, plus cloud logging guidelines.
 
 ### Collection, Management, and Centralisation
 
-- NTP time synchronisation keeps timestamps aligned across sources.
-- `rsyslog` routes specific messages (for example `sshd`) into dedicated files.
-- `logrotate` automates rotation, compression, and hashing of rotated logs for integrity and retention.
-- Storage tiers: Hot (3 to 6 months), Warm (6 months to 2 years), Cold (2 to 5 years).
+- **NTP time synchronisation** keeps timestamps aligned across sources.
+- **rsyslog** routes specific messages (for example `sshd`) into dedicated files.
+- **logrotate** automates rotation, compression, and hashing of rotated logs for integrity and retention.
+- Storage tiers: **Hot** (3 to 6 months), **Warm** (6 months to 2 years), **Cold** (2 to 5 years).
 
 ### Log Analysis Process
 
@@ -163,7 +161,7 @@ Data Sources -> Parsing -> Normalisation -> Sorting -> Classification -> Enrichm
 ## Key Takeaways
 
 | Concept | Operational Meaning |
-| --- | --- |
+|---|---|
 | Terminal fluency | Fast navigation and file inspection during investigation |
 | `grep` and `tail -f` | Isolate failed logins and stream live events |
 | `/var/log/auth.log` | Primary Linux authentication evidence source |
@@ -185,8 +183,8 @@ Data Sources -> Parsing -> Normalisation -> Sorting -> Classification -> Enrichm
 
 ## Evidence
 
-- TryHackMe Linux Fundamentals Part 1 completed at 100%.
-- TryHackMe Intro to Logs completed at 100% (7 tasks, 96 points).
+- TryHackMe **Linux Fundamentals Part 1** completed at 100%.
+- TryHackMe **Intro to Logs** completed at 100% (7 tasks, 96 points).
 - Terminal practical: `whoami`, `ls`, `cat`, `grep THM access.log`.
 - Intro to Logs lab: `sudo -l`, `note.txt`, `rsyslog` and `logrotate` configuration.
 
@@ -195,7 +193,7 @@ Data Sources -> Parsing -> Normalisation -> Sorting -> Classification -> Enrichm
 ## Next Steps
 
 - Week 2, Task 5: Windows Logs and Event Viewer (Event IDs 4624, 4625, 4688, 4720).
-- Correlate Linux and Windows log timelines in the isolated SOC-Lab.
+- Correlate Linux and Windows log timelines in the isolated `SOC-Lab`.
 
 ---
 
