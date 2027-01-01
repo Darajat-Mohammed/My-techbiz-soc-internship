@@ -4,8 +4,8 @@
 **Programme:** TechBiz Academy SOC Analyst Internship, Cohort B-505  
 **Reference:** TBS-INT-2026-4616  
 **Author:** Darajat Mohammed  
-**Date:** December 2026  
-**Companion article:** [Hashnode](LINK_WHEN_PUBLISHED)
+**Date:** 24th December, 2026  
+**Companion article:** [Hashnode](https://darajat.hashnode.dev/how-to-build-a-soc-lab-virtualbox-kali-linux-and-windows-11-explained-simply)
 
 > **Series note:** This is the third entry in my internship series. Each report documents the architecture, troubleshooting, and verification behind the lab build. No flags or quiz answers are included where they would spoil a TryHackMe room.
 
@@ -166,6 +166,6 @@ Completed **TryHackMe Windows Fundamentals 1 (100%)** to reinforce the Windows c
 
 ---
 
-*Part of the Inside My SOC Internship series. Companion article on Hashnode, link: LINK_WHEN_PUBLISHED*
+*Part of the Inside My SOC Internship series. Companion article on Hashnode, [link](https://darajat.hashnode.dev/how-to-build-a-soc-lab-virtualbox-kali-linux-and-windows-11-explained-simply)*
 
 *Until then, keep exploring, keep experimenting, keep learning.*
