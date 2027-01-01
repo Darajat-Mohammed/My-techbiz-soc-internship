@@ -5,7 +5,7 @@
 **Reference:** TBS-INT-2026-4616  
 **Author:** Darajat Mohammed  
 **Date:** 20th December, 2026  
-**Companion article:** [Hashnode]((https://darajat.hashnode.dev/what-a-soc-analyst-actually-does-before-the-breach))
+**Companion article:** [Hashnode](https://darajat.hashnode.dev/what-a-soc-analyst-actually-does-before-the-breach)
 
 > **Series note:** This is the first entry in my internship series. Each report documents method, reasoning, and verified lab work so future readers and beginners can follow the same path. No flags or quiz answers are included where they would spoil a TryHackMe room.
 
