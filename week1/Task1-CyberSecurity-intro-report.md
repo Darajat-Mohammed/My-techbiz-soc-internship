@@ -1,10 +1,10 @@
 # Week 1, Task 1: Cyber Security Foundations and the Architecture of a SOC
 
-**Series:** Inside a SOC Internship: From Zero to Analyst  
+**Series:** Inside my SOC Internship: From Zero to Analyst  
 **Programme:** TechBiz Academy SOC Analyst Internship, Cohort B-505  
 **Reference:** TBS-INT-2026-4616  
 **Author:** Darajat Mohammed  
-**Date:** December 2026  
+**Date:** 20th December, 2026  
 **Companion article:** [Hashnode](LINK_WHEN_PUBLISHED)
 
 > **Series note:** This is the first entry in my internship series. Each report documents method, reasoning, and verified lab work so future readers and beginners can follow the same path. No flags or quiz answers are included where they would spoil a TryHackMe room.
